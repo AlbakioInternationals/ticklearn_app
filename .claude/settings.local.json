@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(for feature in summary subjects quiz_result quiz quick_test own_quiz mcq_viewer chapters change_password)",
+      "Bash(do echo:*)",
+      "Bash(done)",
+      "Bash(flutter analyze:*)",
+      "Bash(flutter pub:*)",
+      "Bash(findstr:*)",
+      "Bash(flutter:*)",
+      "Bash(taskkill:*)",
+      "Bash(adb:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
